@@ -11,6 +11,8 @@ actually method of building the code and doing it very securely is a bless
 This is the better the progression and better work regarding better uses...
 
 In this assignment, I worked on different JavaScript exercises to practice problem-solving and strengthen my coding skills.
+better learning pr 
+and better solution due to code lab. 
 The thing on  away to learn javascript is quite easy but difficult to perform task in that 
 The project focuses on writing clean and simple JavaScript code.
 
